@@ -86,7 +86,7 @@ cp-progress() {
 }
 
 # Aliases
-alias ls="exa -al --color=always --group-directories-first --icons"
+alias ls="exa -al --color=always --group-directories-first --icons always"
 alias vim="nvim" # Use Neovim
 alias start-virsh='sudo virsh net-start default'
 

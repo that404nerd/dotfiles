@@ -1,0 +1,1 @@
+.config/kitty/scroll_mark.py
